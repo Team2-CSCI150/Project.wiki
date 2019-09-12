@@ -1,38 +1,34 @@
 # Features:
-## Student authorization:
-### Check-In        
-* Unique Barcode & Geo Tracker to ensure login location 
-(Teacher has no geo access to location) 			
-### Personal Calendar					   	
-* Personal Events 
-* To-do list feature
-* Breakfast/Lunch 
-### Grades:
-* Can view current grades 												
-### Interactive questions/quizzes
-* lock down feature to not access phones during quizzes or exams
+## Student side:
+### Portal
+- First time sign-in, device is configured and IP is stored.
+###Check-In 							
+- Pressing “I’m here” button and tracks location and record the attendance. 
+- Only available at location.
+(Teacher has no geo access to student location) 			
+### Personal Calendar					   
+- Events 
+- to-do list feature
+### Grades: 							
+### Inbox: notifications						
 
-				
-## Teacher authorization:
-### Automated reports
-* User friendly data entry and calculation for grades	
-### Faster reach to students 					
-* Messages
-### File uploads:       
-* Interactive in-class assignments	
+## Teacher side:
+### Automated reports						
+-Weekly/daily updates on parent email about attendance and grades.	
+-Faster reach to students 					
+### Messages
+###File uploads 				
 
-
-## Parent authorization:
-### School only calendar						
-* Public calendar with events
-### Grades & attendance report					
-### Inbox
-* Gets report cars or can view their kid's graders						 
+> Parent side: (Optional, email will be sent either way)
+School only calendar						
+Grades & attendance report					
+Inbox							 
 
 
 ## Potential Features:
 * Media lockdown component for test time. 
 * Usage tracker
 * Cryptography feature  
+* Interactive quiz/assignments
 
 

@@ -7,11 +7,11 @@
 * Personal Events 
 * To-do list feature
 * Breakfast/Lunch 
-### Grades:
-* Can view current grades 							
-* Inbox: notifications						
-### Interactive questions/quizzes					
 
+### Grades:
+* Can view current grades 												
+### Interactive questions/quizzes
+* lock down feature to not access phones during quizzes or exams				
 ## Teacher authorization:
 ### Automated reports
 * User friendly data entry and calculation for grades	

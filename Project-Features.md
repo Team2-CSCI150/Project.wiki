@@ -6,7 +6,8 @@
 ### Personal Calendar					   	
 * Personal Events 
 * To-do list feature
-### Grades: 							
+### Grades:
+* Can view current grades 							
 * Inbox: notifications						
 ### Interactive questions/quizzes					
 

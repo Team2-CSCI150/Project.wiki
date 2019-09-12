@@ -6,6 +6,7 @@
 ### Personal Calendar					   	
 * Personal Events 
 * To-do list feature
+* Breakfast/Lunch 
 ### Grades:
 * Can view current grades 							
 * Inbox: notifications						

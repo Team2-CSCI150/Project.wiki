@@ -1,5 +1,5 @@
 # Features:
-## Student side:
+## Student authorization:
 ### Check-In        
 - Unique Barcode & Geo Tracker to ensure login location 
 (Teacher has no geo access to location) 			
@@ -10,7 +10,7 @@
 -Inbox: notifications						
 ### Interactive questions/quizzes					
 
-## Teacher side:
+## Teacher authorization:
 ### Automated reports
 -User friendly data entry and calculation for grades	
 ### Faster reach to students 					
@@ -19,7 +19,7 @@
 -Interactive in-class assignments	
 
 
-## Parent side:
+## Parent authorization:
 ### School only calendar						
 -Public calendar with events
 ### Grades & attendance report					

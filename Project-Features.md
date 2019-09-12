@@ -2,7 +2,7 @@
 ## Student side:
 ### Portal
 - First time sign-in, device is configured and IP is stored.
-###Check-In 							
+### Check-In 							
 - Pressing “I’m here” button and tracks location and record the attendance. 
 - Only available at location.
 (Teacher has no geo access to student location) 			

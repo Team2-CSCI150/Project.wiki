@@ -1,33 +1,33 @@
 # Features:
 ## Student authorization:
 ### Check-In        
-- Unique Barcode & Geo Tracker to ensure login location 
+.Unique Barcode & Geo Tracker to ensure login location 
 (Teacher has no geo access to location) 			
 ### Personal Calendar					   	
--Events
--to-do list feature
+.Personal Events
+.To-do list feature
 ### Grades: 							
--Inbox: notifications						
+.Inbox: notifications						
 ### Interactive questions/quizzes					
 
 ## Teacher authorization:
 ### Automated reports
--User friendly data entry and calculation for grades	
+.User friendly data entry and calculation for grades	
 ### Faster reach to students 					
--Messages
+.Messages
 ### File uploads:       
--Interactive in-class assignments	
+.Interactive in-class assignments	
 
 
 ## Parent authorization:
 ### School only calendar						
--Public calendar with events
+.Public calendar with events
 ### Grades & attendance report					
 ### Inbox								 
 
 ## Potential Features:
--Media lockdown component for test time. 
--Usage tracker
--Cryptography feature  
+.Media lockdown component for test time. 
+.Usage tracker
+.Cryptography feature  
 
 

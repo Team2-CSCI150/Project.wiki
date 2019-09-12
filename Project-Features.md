@@ -4,8 +4,8 @@
 .Unique Barcode & Geo Tracker to ensure login location 
 (Teacher has no geo access to location) 			
 ### Personal Calendar					   	
-.Personal Events 
-.To-do list feature
+*Personal Events 
+*To-do list feature
 ### Grades: 							
 .Inbox: notifications						
 ### Interactive questions/quizzes					

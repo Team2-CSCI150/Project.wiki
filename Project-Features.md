@@ -1,4 +1,4 @@
-#Features:
+# Features:
 ## Student side:
 ### Check-In        
 - Unique Barcode & Geo Tracker to ensure login location 

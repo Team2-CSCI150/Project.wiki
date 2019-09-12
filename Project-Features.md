@@ -1,8 +1,4 @@
-# Project
-CoolScan 
-
-School app - Ionic Framework
-Features:
+#Features:
 ## Student side:
 ### Check-In        VIEW ONLY
 - Unique Barcode & Geo Tracker to ensure login location 
@@ -25,11 +21,13 @@ Features:
 
 ## Parent side:
 ### School only calendar						VIEW ONLY
+-Public calendar with events
 ### Grades & attendance report					VIEW ONLY
 ### Inbox								WRITE/VIEW 
 
 ## Potential Features:
-Media lockdown component for test time. Usage tracker
-Cryptography feature  
+-Media lockdown component for test time. 
+-Usage tracker
+-Cryptography feature  
 
 

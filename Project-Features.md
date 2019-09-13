@@ -17,7 +17,7 @@
 -Weekly/daily updates on parent email about attendance and grades.	
 -Faster reach to students 					
 ### Messages
-###File uploads 				
+### File uploads 				
 
 > Parent side: (Optional, email will be sent either way)
 School only calendar						

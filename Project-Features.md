@@ -25,10 +25,10 @@
 - Teacher can upload and share homework, in class assignments, and other course material.
 - If the files has a due date then students' calendar will be update and will remind them when it is due.
 			
-> Parent side: (Optional, email will be sent either way)
+> Parent side: (Optional) 
 - School Calendar View 					
-- Grades & Attendance Report					
-- Inbox							 
+- Grades & Attendance Email Report					
+- Inbox: Parent will receive reports if student is in detention, timeout, and etc.						 
 
 ## Potential Features:
 * Media lockdown component for exam/quizzes days.

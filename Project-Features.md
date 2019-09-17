@@ -9,9 +9,10 @@
 ### Personal Calendar					   
 - Events 
 - to-do list feature
-### Grades: 							
+### Grades: 
+- Can view current grades							
 ### Inbox: notifications						
-
+- Will receive notifications about upcoming events, homework or other assignments and more.
 ## Teacher side:
 ### Automated reports						
 -Weekly/daily updates on parent email about attendance and grades.	

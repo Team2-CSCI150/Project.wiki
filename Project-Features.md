@@ -12,7 +12,7 @@
 - Insert feature to-do list or reminder
 ### Grades: 
 - Can view current grades							
-### Inbox: notifications						
+### Inbox						
 - Will receive notifications about upcoming events, homework or other assignments.
 
 ## Teacher side:

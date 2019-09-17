@@ -21,8 +21,9 @@
 - Weekly updates to the parent's email about their child(s) school attendance and grades						
 ### Grades
 - Can enter in grades manually and once updated the student will receive a notification.
-### Sharing Files 
-- Homework assignments, course material. 
+### Files
+- Teacher can upload and share homework, in class assignments, and other course material.
+- If the files has a due date then students' calendar will be update and will remind them when it is due.
 			
 > Parent side: (Optional, email will be sent either way)
 - School Calendar View 					

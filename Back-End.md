@@ -3,4 +3,4 @@
 * For the database we will be using PHP and MySQL. 
 ### App
 * We are planning to use the Ionic framework for creating the application. 
-** This framework allows to create it for both Android and IOS.
+* This framework allows to create it for both Android and IOS.

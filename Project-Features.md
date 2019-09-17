@@ -6,7 +6,7 @@
 - Device is configured and IP is stored.
 ### Check-In 							
 - Pressing “I’m here” button and tracks location and record the attendance. 
-- Only available at location.
+- Only able to check in if within the radius classroom location.
 (Teacher has no geo access to student location) 			
 ### Personal Calendar					   
 - School Events 

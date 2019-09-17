@@ -14,13 +14,13 @@
 ### Grades: 
 - Can view current grades							
 ### Inbox						
-- Will receive notifications about upcoming events, homework or other assignments
+- Will receive notifications about upcoming events, homework or other assignments, and updated grades
 
 ## Teacher side:
 ### Automated reports						
-- Weekly/daily updates on parent email about school attendance and grades						
+- Weekly updates to the parent's email about their child(s) school attendance and grades						
 ### Grades
-- Can enter in grades manually.
+- Can enter in grades manually and once updated the student will receive a notification.
 ### Sharing Files 
 - Homework assignments, course material. 
 			

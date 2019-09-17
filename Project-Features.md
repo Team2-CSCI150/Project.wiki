@@ -7,10 +7,10 @@
 ### Check-In 							
 - Pressing “I’m here” button and tracks location and record the attendance. 
 - Only able to check in if within the radius classroom location.
-(Teacher has no geo access to student location) 			
+- (Teacher has no geo access to student location) 			
 ### Personal Calendar					   
-- School Events 
-- Insert feature such as to-do list and reminders
+- Student can view school events, school breakfast/lunch items.
+- Student can add/view their to-do list and reminders.
 ### Grades: 
 - Can view current grades							
 ### Inbox						

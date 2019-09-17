@@ -1,4 +1,5 @@
 # Features:
+
 ## Student side:
 ### Portal
 - First time sign-in, device is configured and IP is stored.
@@ -7,29 +8,28 @@
 - Only available at location.
 (Teacher has no geo access to student location) 			
 ### Personal Calendar					   
-- Events 
-- to-do list feature
+- School Events 
+- Insert feature to-do list or reminder
 ### Grades: 
 - Can view current grades							
 ### Inbox: notifications						
-- Will receive notifications about upcoming events, homework or other assignments and more.
+- Will receive notifications about upcoming events, homework or other assignments.
+
 ## Teacher side:
 ### Automated reports						
--Weekly/daily updates on parent email about attendance and grades.	
--Faster reach to students 					
-### Messages
-### File uploads 				
-
+- Weekly/daily updates on parent email about school attendance and grades.						
+###Grades
+- Can enter in grades manually.
+### Sharing Files 
+- Homework assignments, course material. 
+			
 > Parent side: (Optional, email will be sent either way)
-School only calendar						
-Grades & attendance report					
-Inbox							 
-
+- School Calendar View 					
+- Grades & Attendance Report					
+- Inbox							 
 
 ## Potential Features:
-* Media lockdown component for test time. 
+* Media lockdown component for exam/quizzes days.
+* Interactive quiz/assignments.
 * Usage tracker
 * Cryptography feature  
-* Interactive quiz/assignments
-
-

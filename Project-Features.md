@@ -3,6 +3,7 @@
 ## Student side:
 ### Portal
 - First time sign-in, device is configured and IP is stored.
+- User will sign in with their given username and password
 ### Check-In 							
 - Pressing “I’m here” button and tracks location and record the attendance. 
 - Only available at location.

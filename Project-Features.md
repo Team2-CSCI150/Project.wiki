@@ -10,7 +10,7 @@
 (Teacher has no geo access to student location) 			
 ### Personal Calendar					   
 - School Events 
-- Insert feature to-do list or reminder
+- Insert feature such as to-do list and reminders
 ### Grades: 
 - Can view current grades							
 ### Inbox						

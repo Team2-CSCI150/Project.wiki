@@ -3,7 +3,7 @@
 ## Student side:
 ### Portal
 - User will sign in with their given username and password
-- Device is configured and IP is stored.
+- Device is configured and IP is stored on first sign-in.
 ### Check-In 							
 - Pressing “I’m here” button and tracks location and record the attendance. 
 - Only able to check in if within the radius classroom location.

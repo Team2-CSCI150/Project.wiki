@@ -8,9 +8,9 @@
 * For the check-in feature the Google Maps API will be used to configure the geo location radius tracker.
 
 ### Anti-Spoofing
-*This can be placed in back-end due to the process being generally "behind the scenes".
-*We can simply to multi-form tracking when the mobile device is trying to gain access to "Check-In".
-*In addition of the tracking mechanisms, we will have the mobile device talk to and receive encrypted data via the school wifi (which is the designated hotspot for the app to be used).
-*In case of heavily modified devices, the way in which the physical device 'talks' to the server will identify the spoofing.
-*If in case there is a hard coded script, we can again check if there are other apps within a device that is trying to bypass spoof the user's location.
-*The technologies we will use will be GPS, GSM, and LAN Reporting.  
+* This can be placed in back-end due to the process being generally "behind the scenes".
+* We can simply to multi-form tracking when the mobile device is trying to gain access to "Check-In".
+* In addition of the tracking mechanisms, we will have the mobile device talk to and receive encrypted data via the school wifi (which is the designated hotspot for the app to be used).
+* In case of heavily modified devices, the way in which the physical device 'talks' to the server will identify the spoofing.
+* If in case there is a hard coded script, we can again check if there are other apps within a device that is trying to bypass spoof the user's location.
+* The technologies we will use will be GPS, GSM, and LAN Reporting.  

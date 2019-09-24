@@ -2,7 +2,8 @@
 
 ## Student side:
 ### Portal
-- User will sign in with their given username and password (row 7)
+- User will sign in with their school name and position
+- Each student picks a unique password the first time they log into the app (row 7)
 - Device is configured and IP is stored on first sign-in.
 ### Check-In 							
 - Pressing “I’m here” button and check current location and record the attendance. 

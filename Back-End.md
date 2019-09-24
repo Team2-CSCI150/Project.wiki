@@ -7,7 +7,7 @@
 * This framework allows to create it for both Android and IOS.
 * For the check-in feature the Google Maps API will be used to configure the geo location radius tracker.
 
-### Anti-Spoofing (Row 3)
+### Anti-Spoofing (Row 3 & 8)
 * This can be placed in back-end due to the process being generally "behind the scenes".
 * We can simply to multi-form tracking when the mobile device is trying to gain access to "Check-In".
 * In addition of the tracking mechanisms, we will have the mobile device talk to and receive encrypted data via the school wifi (which is the designated hotspot for the app to be used).

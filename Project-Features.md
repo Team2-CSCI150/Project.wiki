@@ -11,11 +11,12 @@
 ### Personal Calendar					   
 - Student can view school events, school breakfast/lunch items.
 - Student can add/view their to-do list and reminders.
-- (School Admins are able to add events to the calander, row 10)
+- (School Admins are able to add events to the calander, row 11)
 ### Grades: 
 - Can view current grades							
 ### Inbox						
 - Will receive notifications about upcoming events, homework or other assignments, and updated grades
+- Student will be able to email/reply to the teacher (still in discussion, row 13)
 
 ## Teacher side:
 ### Automated reports						

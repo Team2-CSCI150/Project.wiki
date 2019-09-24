@@ -11,6 +11,7 @@
 ### Personal Calendar					   
 - Student can view school events, school breakfast/lunch items.
 - Student can add/view their to-do list and reminders.
+- (School Admins are able to add events to the calander, row 10)
 ### Grades: 
 - Can view current grades							
 ### Inbox						

@@ -1,6 +1,7 @@
 ## There are some back-end components to the project:
 ### Database
-* For the database we will be using MySQL. 
+* For the database we will be using MySQL.
+* The database will be used to record/update student information and calendar info (row 8)
 ### App
 * User interface and profiles will be maintained using PHP. 
 * We are planning to use the Ionic framework for creating the application. 

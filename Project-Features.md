@@ -2,11 +2,12 @@
 
 ## Student side:
 ### Portal
-- User will sign in with their given username and password
+- User will sign in with their given username and password (row 7)
 - Device is configured and IP is stored on first sign-in.
 ### Check-In 							
 - Pressing “I’m here” button and check current location and record the attendance. 
 - Only able to check in if within the radius classroom location.
+- Will perform an internal series of checking to validate user location (row 2)
 - Teacher has no geo access to student location			
 ### Personal Calendar					   
 - Student can view school events, school breakfast/lunch items.

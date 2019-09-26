@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Team2-CSCI150/Project/master/Blank%20Diagram(1).png)
+https://github.com/Team2-CSCI150/Project/blob/master/Final_wireFrame.jpeg

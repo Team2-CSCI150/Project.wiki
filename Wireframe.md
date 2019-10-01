@@ -1,1 +1,1 @@
-https://github.com/Team2-CSCI150/Project/blob/master/Blank%20Diagram%20(2).png
+![](https://github.com/Team2-CSCI150/Project/blob/master/Blank%20Diagram%20(2).png)

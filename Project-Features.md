@@ -25,9 +25,6 @@
 - Weekly updates to the parent's email about their child(s) school attendance and grades						
 ### Grades
 - Can enter in grades manually and once updated the student will receive a notification.
-### Files
-- Teacher can upload and share homework, in class assignments, and other course material.
-- If the files has a due date then students' calendar will be update and will remind them when it is due.
 			
 > Parent side: (Optional) 
 - School Calendar View 					
@@ -35,6 +32,7 @@
 - Inbox: Parent will receive reports if student is in detention, timeout, and etc.						 
 
 ## Potential Features:
+* File sharing for teachers to share assignments or other course materials with students. Files may also be associated with events in the calendar (e.g. due dates).
 * Media lockdown component for exam/quizzes days.
 * Interactive quiz/assignments.
 * Usage tracker

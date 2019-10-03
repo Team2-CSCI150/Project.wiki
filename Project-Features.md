@@ -24,14 +24,10 @@
 ### Automated reports						
 - Weekly updates to the parent's email about their child(s) school attendance and grades						
 ### Grades
-- Can enter in grades manually and once updated the student will receive a notification.
-			
-> Parent side: (Optional) 
-- School Calendar View 					
-- Grades & Attendance Email Report					
-- Inbox: Parent will receive reports if student is in detention, timeout, and etc.						 
+- Can enter in grades manually and once updated the student will receive a notification.				 
 
 ## Potential Features:
+* Parent side access that allows parents of the student to view their child's grades/attendance, access the school calendar, and send messages directly to the teacher.
 * File sharing for teachers to share assignments or other course materials with students. Files may also be associated with events in the calendar (e.g. due dates).
 * Media lockdown component for exam/quizzes days.
 * Interactive quiz/assignments.

@@ -2,10 +2,9 @@
 
 ## Student side:
 ### Portal 
-ID:P1 
-- User will sign in with their school name and position
-- ID:P2 Each student picks a unique password the first time they log into the app (row 7)
-- ID:P3 Device is configured and IP is stored on first sign-in.
+**ID:P1** User will sign in with their school name and position
+**ID:P2** Each student picks a unique password the first time they log into the app (row 7)
+**ID:P3** Device is configured and IP is stored on first sign-in.
 ### Check-In 							
 - ID:CI1 Pressing “I’m here” button and check current location and record the attendance. 
 - ID:CI2 Only able to check in if within the radius classroom location.

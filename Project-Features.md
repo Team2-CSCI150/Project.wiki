@@ -1,15 +1,16 @@
 # Features:
 
 ## Student side:
-### Portal (1)
-- (1A) User will sign in with their school name and position
-- (1B) Each student picks a unique password the first time they log into the app (row 7)
-- (1C) Device is configured and IP is stored on first sign-in.
-### Check-In (2)							
-- (2A) Pressing “I’m here” button and check current location and record the attendance. 
-- (2B) Only able to check in if within the radius classroom location.
-- (2C) Will perform an internal series of checking to validate user location (row 2)
-- (2D) Teacher has no geo access to student location			
+### Portal 
+ID:P1 
+- User will sign in with their school name and position
+- ID:P2 Each student picks a unique password the first time they log into the app (row 7)
+- ID:P3 Device is configured and IP is stored on first sign-in.
+### Check-In 							
+- ID:CI1 Pressing “I’m here” button and check current location and record the attendance. 
+- ID:CI2 Only able to check in if within the radius classroom location.
+- ID:CI3 Will perform an internal series of checking to validate user location (row 2)
+- ID:CI4 Teacher has no geo access to student location			
 ### Personal Calendar (3)				   
 - (3A) Student can view school events, school breakfast/lunch items.
 - (3B) Student can add/view their to-do list and reminders.

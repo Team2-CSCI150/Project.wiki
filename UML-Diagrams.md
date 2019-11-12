@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Team2-CSCI150/Project/master/UML%20Chart.png)
+![](https://raw.githubusercontent.com/Team2-CSCI150/Project/dev/UML%20Chart.2.jpeg)

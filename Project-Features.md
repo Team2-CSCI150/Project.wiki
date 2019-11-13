@@ -17,16 +17,11 @@
 ### Grades 
 - **ID:G1** Can view current grades							
 ### Inbox 				
-- **ID:IB1** Will receive notifications about upcoming events, homework or other assignments, and updated grades
-- **ID:IB2** Student will be able to email/reply to the teacher (still in discussion, row 13)
+- **ID:IB1** Student will be able to message their teachers (still in discussion, row 13)
 
-## Teacher side:
-### Automated reports 					
-- **ID:R** Weekly updates to the parent's email about their child(s) school attendance and grades						
-### Grades 
-- **ID:G2** Can enter in grades manually and once updated the student will receive a notification.				 
-
-## Potential Features:
+## Potential Features:					
+* Weekly updates to the parent's email about their child(s) school attendance and grades						
+*Teacher can enter in grades manually and once updated the student will receive a notification.	
 * Parent side access that allows parents of the student to view their child's grades/attendance, access the school calendar, and send messages directly to the teacher.
 * File sharing for teachers to share assignments or other course materials with students. Files may also be associated with events in the calendar (e.g. due dates).
 * Media lockdown component for exam/quizzes days.

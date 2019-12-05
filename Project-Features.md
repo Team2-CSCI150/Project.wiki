@@ -9,7 +9,7 @@
 - **ID:CI1** Pressing “I’m here” button and check current location and record the attendance. 
 - **ID:CI2** Only able to check in if within the radius classroom location.
 - **ID:CI3** Will perform an internal series of checking to validate user location (row 2)
-- **ID:CI4** Teacher has no geo access to student location			
+- **ID:CI4** Students will see their average for the class attendance after checkin.			
 ### Personal Calendar 				   
 - **ID:C1** Student can view school events, school breakfast/lunch items.(School Admins are able to add events to the calander, row 11)
 - **ID:C2** Student can add/view their to-do list and reminders.

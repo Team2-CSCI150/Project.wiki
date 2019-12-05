@@ -1,1 +1,1 @@
-![](Wireframe.jpeg)
+![](https://raw.githubusercontent.com/Team2-CSCI150/Project/dev/Wireframe.jpeg)

@@ -2,7 +2,7 @@
 
 ## Student side:
 ### Portal 
-- **ID:P1** User will sign in with their school name and position
+- **ID:P1** User will register with their school name, ID, and position
 - **ID:P2** Each student picks a unique password the first time they log into the app (row 7)
 - **ID:P3** Device is configured and IP is stored on first sign-in.
 ### Check-In 							
